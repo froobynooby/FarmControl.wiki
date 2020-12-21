@@ -23,7 +23,7 @@ An entity type can either be a specific type of entity, e.g. "zombie"; "cow"; "b
 The following group definition will capture any group of 10 cows or 10 pigs (but not 10 cows AND pigs) within a 5 block distance of each other.
 ```yaml
 group:
-  types:
+  type:
     - "pig"
     - "cow"
   count: 10
