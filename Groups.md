@@ -9,6 +9,16 @@ Groups are sets of entities that have strict rules for membership. Groups have s
 | `count`       | `Number`      | The minimum number of entities required for the group.  |
 | `pure`    | `Boolean`      | Whether all of the group members must be of the same type.  |
 
+## Types
+
+An entity type can either be a specific type of entity, e.g. "zombie"; "cow"; "bat", or it can be a category of entities from the following table
+
+| Category      |Description          |
+| ------------- | ------------- |
+| `category:animal`        | Animals such as cows, pigs, sheep and rabbits. |
+| `category:monster` | Monsters such as zombies, creepers, endermen and skeletons. |
+| `category:ambient`       | Ambient mobs - currently just bats.  |
+
 ## Example
 The following group definition will capture any group of 10 cows or 10 pigs (but not 10 cows AND pigs) within a 5 block distance of each other.
 ```yaml
