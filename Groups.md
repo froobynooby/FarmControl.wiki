@@ -17,6 +17,7 @@ An entity type can either be a specific type of entity, e.g. "zombie"; "cow"; "b
 | ------------- | ------------- |
 | `category:animal`        | Animals such as cows, pigs, sheep and rabbits. |
 | `category:monster` | Monsters such as zombies, creepers, endermen and skeletons. |
+| `category:fish` | Fish such as salmon, cod and pufferfish. |
 | `category:ambient`       | Ambient mobs - currently just bats.  |
 
 ## Example
