@@ -5,9 +5,10 @@ Groups are sets of entities that have strict rules for membership. Groups have s
 | Property      | Type          | Description          |
 | ------------- | ------------- | ------------- |
 | `type`        | List of `String` | A list of eligible types a group member can be. |
-| `distance`    | `Number`      | The maximum distance an entity can be from another group member.  |
+| `distance`    | `Number` or "same-chunk"      | The maximum distance an entity can be from another group member (or within the same chunk). |
 | `count`       | `Number`      | The minimum number of entities required for the group.  |
 | `pure`    | `Boolean`      | Whether all of the group members must be of the same type.  |
+| `ignore-vertical-distance` | `Boolean` | Whether to ignore the y-axis in distance calculations. |
 
 ## Types
 
