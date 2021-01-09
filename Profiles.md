@@ -19,7 +19,7 @@ The following profile will ensure there are no more than 20 monsters all within 
 ```yml
 trim-monsters:
   group:
-    type:
+    types:
       - "category:monster"
     count: 21
     distance: 5
