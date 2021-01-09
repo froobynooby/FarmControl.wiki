@@ -23,7 +23,8 @@ An entity type can either be a specific type of entity, e.g. "zombie"; "cow"; "b
 | `category:ambient`       | Ambient mobs - currently just bats.  |
 | `category:tameable`       | Tameable mobs such as cats, wolves and horses.  |
 
-## Example
+## Examples
+###  Example 1
 The following group definition will capture any group of 10 cows or 10 pigs (but not 10 cows AND pigs) within a 5 block distance of each other.
 ```yaml
 group:
@@ -33,4 +34,29 @@ group:
   count: 10
   distance: 5
   pure: true
+```
+
+
+###  Example 2
+The following group definition will capture any group of 20 or more monsters in a chunk, excluding creepers. The monsters do not need the same type to be in a group together, so 10 zombies and 10 skeletons in the same chunk would fit into this definition, for example.
+```yaml
+group:
+  type:
+    - "category:monster"
+  exclude-type:
+    - "creeper"
+  count: 20
+  distance: same-chunk
+```
+
+
+###  Example 3
+The following group definition will capture any group of 20 or more fish all within a distance of 20 of each other, ignoring the vertical component in distance calculations.
+```yaml
+group:
+  type:
+    - "category:fish"
+  count: 20
+  distance: 20
+  ignore-vertical-distance: true
 ```
