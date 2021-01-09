@@ -4,7 +4,7 @@ Groups are sets of entities that have strict rules for membership. Groups have s
 
 | Property      | Type          | Description          |
 | ------------- | ------------- | ------------- |
-| `type`        | List of `String` | A list of eligible types a group member can be. |
+| `types`        | List of `String` | A list of eligible types a group member can be. |
 | `exclude-types`        | List of `String` | A list of entity types a group member cannot be. |
 | `distance`    | `Number` or "same-chunk"      | The maximum distance an entity can be from another group member. |
 | `count`       | `Number`      | The minimum number of entities required for the group.  |
@@ -28,7 +28,7 @@ An entity type can either be a specific type of entity, e.g. "zombie"; "cow"; "b
 The following group definition will capture any group of 10 cows or 10 pigs (but not 10 cows AND pigs) within a 5 block distance of each other.
 ```yaml
 group:
-  type:
+  types:
     - "pig"
     - "cow"
   count: 10
@@ -41,9 +41,9 @@ group:
 The following group definition will capture any group of 20 or more monsters in a chunk, excluding creepers. The monsters do not need the same type to be in a group together, so 10 zombies and 10 skeletons in the same chunk would fit into this definition, for example.
 ```yaml
 group:
-  type:
+  types:
     - "category:monster"
-  exclude-type:
+  exclude-types:
     - "creeper"
   count: 20
   distance: same-chunk
@@ -54,7 +54,7 @@ group:
 The following group definition will capture any group of 20 or more fish all within a distance of 20 of each other, ignoring the vertical component in distance calculations.
 ```yaml
 group:
-  type:
+  types:
     - "category:fish"
   count: 20
   distance: 20
