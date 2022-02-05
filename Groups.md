@@ -22,6 +22,7 @@ An entity type can either be a specific type of entity, e.g. "zombie"; "cow"; "b
 | `category:fish` | Fish such as salmon, cod and pufferfish. |
 | `category:ambient`       | Ambient mobs - currently just bats.  |
 | `category:tameable`       | Tameable mobs such as cats, wolves and horses.  |
+| `category:raider`       | Raiders such as pillagers, evokers and vindicators.  |
 
 ## Examples
 ###  Example 1
