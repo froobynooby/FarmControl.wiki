@@ -11,7 +11,7 @@ Groups are sets of entities that have strict rules for membership. Groups have s
 | `pure`    | `Boolean`      | Whether all of the group members must be of the same type.  |
 | `ignore-vertical-distance` | `Boolean` | Whether to ignore the y-axis in distance calculations. |
 
-## Types
+## Entity types
 
 An entity type can either be a specific type of entity, e.g. "zombie"; "cow"; "bat", or it can be a category of entities from the following table
 
