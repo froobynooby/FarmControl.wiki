@@ -14,7 +14,9 @@ profile-name:
 ```
 See [[Groups]] to learn how to write a group definition and [[Actions]] to learn a list of actions and what they do.
 
-## Example
+## Examples
+
+### Example 1
 The following profile will ensure there are no more than 20 monsters all within 5 blocks of each other, such as in an experience grinder.
 ```yml
 trim-monsters:
@@ -25,4 +27,18 @@ trim-monsters:
     distance: 5
   actions:
     - kill
+```
+
+### Example 2
+The following profile will remove the awareness and disable collisions of groups of 20 chickens and/or rabbits all within 1 block of each other.
+```yml
+nerf-dense-chicken-rabbit-farms:
+  group:
+    types:
+      - chicken
+      - rabbit
+    count: 20
+    distance: 1
+  actions:
+    - remove-awareness
 ```
