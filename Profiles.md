@@ -6,7 +6,7 @@ A profile is written in the form
 ```yaml
 profile-name:
   group:
-    {group-definition}
+    {group definition - see wiki page for 'Groups'}
   actions:
     - action1
     - action2
