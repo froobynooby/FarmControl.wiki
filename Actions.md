@@ -3,7 +3,7 @@
 
 | Action        | Description |
 | ------------- | ------------- |
-| `disable-breeding` | Prevents the entity from being able to enter love mode. |
+| `disable-breeding` | Stops the entity from breeding. |
 | `disable-collisions` | Stops the entity from colliding with other entities. |
 | `kill`  | Kills the entity (the entity will drop items).  |
 | `remove`| Removes the entity (the entity will not drop items).|
