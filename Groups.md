@@ -24,6 +24,8 @@ An entity type can either be a specific type of entity, e.g. "zombie"; "cow"; "b
 | `category:tameable`       | Tameable mobs such as cats, wolves and horses.  |
 | `category:raider`       | Raiders such as pillagers, evokers and vindicators.  |
 | `category:golem`       | Golems such as iron golems, snow golems and shulkers.  |
+| `category:vehicle`       | Boats and minecarts.  |
+| `category:projectile`       | Projectile entities such as arrows, tridents and wither skulls.  |
 
 ## Examples
 ###  Example 1
